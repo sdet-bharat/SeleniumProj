@@ -7,10 +7,10 @@ import com.bharat.base.BaseTest;
 
 @Test
 public class LoginTest extends BaseTest{
-	
+
 	public void loginAsBankManager() throws InterruptedException {
 		driver.findElement(By.cssSelector(Or.getProperty("bnkMngrLgn"))).click();
-		Thread.sleep(3000);
+		Thread.sleep(2000);
 	}
 
 }
